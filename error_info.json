@@ -1,0 +1,1 @@
+{"error_message":"该项目需要Discord API密钥(DISCORD_BOT_TOKEN和DISCORD_GUILD_ID)才能进行本地测试，无法在无外部依赖环境下测试"}
